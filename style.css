@@ -1,0 +1,21 @@
+table {
+    -collapse: collapse;
+    width: 100%;
+    font-family: "Poppins", sans-serif;
+}
+
+th, td{
+    border: 1px solid black;
+    text-align-last: center;
+    padding: 8px;
+}
+
+th{
+    background-color: #1b1f3b;
+    color: white;
+    text-: uppercase;
+}
+
+caption{
+    margin-bottom: 8px;
+}
